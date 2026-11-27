@@ -40,6 +40,10 @@ jobs:
           -e 's/sourceCompatibility = 1.8/sourceCompatibility = 17/g' \
           -e 's/targetCompatibility = 1.8/targetCompatibility = 17/g' {} +
 
+      - name: Check Gradle configuration
+        run: |
+          find SmartChargeAlarm -type f \( -name "build.gradle" -o -name "build.gradle.kts" \) -print -exec cat {} \;
+
       - name: Build APK
         run: |
           cd SmartChargeAlarm
