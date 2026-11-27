@@ -42,6 +42,7 @@ jobs:
       - name: Check Gradle configuration
         run: |
           find SmartChargeAlarm -type f \( -name "build.gradle" -o -name "build.gradle.kts" \) -print -exec cat {} \;
+
       - name: Build APK
         run: |
           cd SmartChargeAlarm
